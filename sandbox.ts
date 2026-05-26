@@ -1,8 +1,25 @@
+let player_name = "john doe"
+let age = 34;
+let isIndian = true;
 
 
-const inputs = document.querySelectorAll("input")
-console.log(inputs)
+
+// player_name = 234;
 
 
-inputs.forEach(input=> console.log(input))
-console.log("hello world")
+player_name = "rohan sharma"
+
+// age = "hello"
+
+age = 34
+
+// isIndian = "Yes"
+
+isIndian = false
+
+
+const sq = (n:number)=>n**2
+
+
+// console.log(sq("2"))
+console.log(sq(2))

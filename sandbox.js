@@ -1,5 +1,13 @@
 "use strict";
-const inputs = document.querySelectorAll("input");
-console.log(inputs);
-inputs.forEach(input => console.log(input));
-console.log("hello world");
+let player_name = "john doe";
+let age = 34;
+let isIndian = true;
+// player_name = 234;
+player_name = "rohan sharma";
+// age = "hello"
+age = 34;
+// isIndian = "Yes"
+isIndian = false;
+const sq = (n) => n ** 2;
+// console.log(sq("2"))
+console.log(sq(2));
