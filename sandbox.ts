@@ -1,25 +1,33 @@
-let player_name = "john doe"
-let age = 34;
-let isIndian = true;
+// array
+
+const items = ["john","james","josie"]
+
+items.push("hello world")
+// items.push(345)
+// items[0] = 23
+
+
+console.log(items)
+
+const mixed = ["hello", 23]
+mixed.push("bye")
+mixed.push(45)
+mixed[2] = "yo yo"
 
 
 
-// player_name = 234;
+let car = {
+    model : "i10",
+    brand : "Hyundai",
+    year : 2020
+}
 
 
-player_name = "rohan sharma"
-
-// age = "hello"
-
-age = 34
-
-// isIndian = "Yes"
-
-isIndian = false
+// car.model = 34;
+// car.year = "hello"
 
 
-const sq = (n:number)=>n**2
 
-
-// console.log(sq("2"))
-console.log(sq(2))
+// car = {
+//     car_brand : "hello"
+// }

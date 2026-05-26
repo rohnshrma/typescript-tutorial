@@ -1,13 +1,21 @@
 "use strict";
-let player_name = "john doe";
-let age = 34;
-let isIndian = true;
-// player_name = 234;
-player_name = "rohan sharma";
-// age = "hello"
-age = 34;
-// isIndian = "Yes"
-isIndian = false;
-const sq = (n) => n ** 2;
-// console.log(sq("2"))
-console.log(sq(2));
+// array
+const items = ["john", "james", "josie"];
+items.push("hello world");
+// items.push(345)
+// items[0] = 23
+console.log(items);
+const mixed = ["hello", 23];
+mixed.push("bye");
+mixed.push(45);
+mixed[2] = "yo yo";
+let car = {
+    model: "i10",
+    brand: "Hyundai",
+    year: 2020
+};
+// car.model = 34;
+// car.year = "hello"
+// car = {
+//     car_brand : "hello"
+// }
